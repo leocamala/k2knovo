@@ -1,0 +1,5 @@
+{
+  "prefetch": [
+    { "where": { "and": [{ "href_matches": "/k2knovo/*" }, { "not": { "href_matches": "/k2knovo/compartilhar/*" } }, { "not": { "selector_matches": "a[href*=\"#\"]" } }] }, "eagerness": "moderate" }
+  ]
+}

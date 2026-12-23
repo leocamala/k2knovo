@@ -1,0 +1,1 @@
+import{n as e}from"./DtWhZNhH.js";e(`.tr button`).forEach(e=>e.addEventListener(`click`,()=>e.setAttribute(`aria-pressed`,String(e.getAttribute(`aria-pressed`)!==`true`))));

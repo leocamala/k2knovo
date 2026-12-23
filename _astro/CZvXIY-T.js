@@ -1,0 +1,1 @@
+import{n as e}from"./DtWhZNhH.js";var t=new Date().getFullYear();e(`[data-desde]`).forEach(e=>e.textContent=String(t-Number(e.dataset.desde))),e(`[data-ano]`).forEach(e=>e.textContent=String(t));
