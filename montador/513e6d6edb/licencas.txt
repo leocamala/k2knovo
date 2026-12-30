@@ -23,3 +23,5 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
 Lâminas de madeira e pedras livres (CC0): Poly Haven e ambientCG
+
+Ícones do site e do montador: Phosphor Icons (https://github.com/phosphor-icons/core), Copyright (c) Phosphor Icons, com a mesma licença MIT acima
